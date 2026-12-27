@@ -3,69 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Портфолио</title>
+    <title data-i18n="page.title">Alex.under — портфолио AI-веб-разработчика</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%23080B14'/%3E%3Cellipse%20cx='16'%20cy='16'%20rx='12'%20ry='6'%20transform='rotate(-35%2016%2016)'%20fill='none'%20stroke='%238B5CF6'%20stroke-width='2'/%3E%3Ccircle%20cx='16'%20cy='16'%20r='4'%20fill='%2322D3EE'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header id="top" class="site-header">
+        <a class="skip-link" href="#main-content" data-i18n="nav.skip">Перейти к основному содержимому</a>
+        <a class="brand" href="#top">Alex.under</a>
 
-    <header>
-        <h1>Alex.under</h1>
-        <p>Начинающий AI-веб-разработчик</p>
-
-        <nav>
-            <a href="#about">Обо мне</a>
-            <a href="#skills">Навыки</a>
-            <a href="#projects">Проекты</a>
-            <a href="#contacts">Контакты</a>                            
+        <button id="menuButton" class="menu-toggle" type="button" aria-controls="site-nav"
+                aria-expanded="false" data-i18n="nav.menu" hidden>Меню</button>
+        <nav id="site-nav" class="site-nav" aria-label="Основная навигация" data-i18n-label="nav.label">
+            <a href="#about" data-i18n="nav.about">Обо мне</a>
+            <a href="#services" data-i18n="nav.services">Услуги</a>
+            <a href="#skills" data-i18n="nav.skills">Навыки</a>
+            <a href="#projects" data-i18n="nav.projects">Проекты</a>
+            <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
         </nav>
-        <button id="helloButton">Посмотри, что скрывает нора</button>   
-        <button id="themeButton">Светлая тема</button>
+
+        <div class="site-controls">
+            <div class="language-switcher" role="group" aria-label="Язык сайта"
+                 data-i18n-label="language.label" hidden>
+                <button type="button" lang="ru" data-language="ru" aria-pressed="true">Русский</button>
+                <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+            </div>
+            <button id="themeButton" class="theme-toggle" type="button">Светлая тема</button>
+        </div>
     </header>
 
-    <main>
-        <section id="about">
-            <h2>Обо мне</h2>
-            <p>
-                Я изучаю веб-разработку, искусственный
-                интеллект и создание цифровых продуктов.
-                Дальше-больше
+    <main id="main-content" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title" data-i18n="hero.title">Alex.under — AI-веб-разработчик</h1>
+                <p data-i18n="hero.description">
+                    Разрабатываю сайты для малого бизнеса и предпринимателей с помощью веб-технологий и ИИ.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects" data-i18n="hero.projects">Посмотреть проекты</a>
+                    <button id="helloButton" class="button button-secondary" type="button"
+                            data-i18n="hero.hello">Посмотри, что скрывает нора</button>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true"></div>
+        </section>
+
+        <section id="about" aria-labelledby="about-title" tabindex="-1">
+            <h2 id="about-title" data-i18n="about.title">Обо мне</h2>
+            <p data-i18n="about.description">
+                Я изучаю веб-разработку, искусственный интеллект и создание цифровых продуктов.
+                Применяю новые знания в учебных проектах.
             </p>
         </section>
 
-        <section id="skills">
-            <h2>Мои навыки</h2>
-
-            <ul>
-                <li>Работа с ChatGPT</li>
-                <li>Основы HTML</li>
-                <li>Работа с Visual Studio Code</li>
-                <li>Основы работы с терминалом</li>
-                <li>Создание AI-приложений</li>
-                <li>Создание AI-видео</li>
+        <section id="services" aria-labelledby="services-title" tabindex="-1">
+            <h2 id="services-title" data-i18n="services.title">Услуги</h2>
+            <ul class="service-list">
+                <li class="service-card">
+                    <h3 data-i18n="services.websites.title">Сайты услуг</h3>
+                    <p data-i18n="services.websites.description">
+                        Страницы, на которых посетители могут узнать об услугах и найти способ связи.
+                    </p>
+                </li>
+                <li class="service-card">
+                    <h3 data-i18n="services.landing.title">Лендинги</h3>
+                    <p data-i18n="services.landing.description">
+                        Одностраничные сайты, которые объясняют одно предложение и помогают сделать следующий шаг.
+                    </p>
+                </li>
+                <li class="service-card">
+                    <h3 data-i18n="services.portfolio.title">Портфолио</h3>
+                    <p data-i18n="services.portfolio.description">
+                        Сайты для специалистов и предпринимателей, которым нужно показать примеры работ
+                        и рассказать о своём подходе.
+                    </p>
+                </li>
             </ul>
         </section>
 
-        <section id="projects">
-            <h2>Мои проекты</h2>
-
-            <h3>Личный сайт-портфолио</h3>
-            <p>Мой первый проект в рамках AI Web Academy.</p>
-            <h3>Коммерческий сайт услуг по благоустройству территорий</h3>
-            <p>Сайт для специалиста, который занимается благоустройством территорий. Основные услуги — создание посевных и укладка рулонных газонов, механизированная обработка земли, обустройство парковок и дорожек, копка траншей, устройство дренажных систем и уборка снега трактором.</p>
-            <p>Статус: Запланирован</p>   
-            <h3>Сайт для стоматологической клиники.</h3>
-            <p>Проект для стоматологической клиники, будет разработан с использованием AI.</p>
-            <p>Статус: запланирован</p>
+        <section id="skills" aria-labelledby="skills-title" tabindex="-1">
+            <h2 id="skills-title" data-i18n="skills.title">Навыки и технологии</h2>
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3 data-i18n="skills.web.title">Веб-разработка</h3>
+                    <ul>
+                        <li data-i18n="skills.web.html">Основы HTML</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skills.tools.title">Инструменты</h3>
+                    <ul>
+                        <li data-i18n="skills.tools.editor">Работа с Visual Studio Code</li>
+                        <li data-i18n="skills.tools.terminal">Основы работы с терминалом</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skills.ai.title">Искусственный интеллект</h3>
+                    <ul>
+                        <li data-i18n="skills.ai.chatgpt">Работа с ChatGPT</li>
+                        <li data-i18n="skills.ai.apps">Создание AI-приложений</li>
+                        <li data-i18n="skills.ai.video">Создание AI-видео</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-        <section id="contacts">
-            <h2>Контакты</h2>
-            <p>Контактная информация появится позже.</p>
+        <section id="projects" aria-labelledby="projects-title" tabindex="-1">
+            <h2 id="projects-title" data-i18n="projects.title">Проекты</h2>
+            <div class="project-grid">
+                <article class="project-card" aria-labelledby="project-portfolio-title">
+                    <h3 id="project-portfolio-title">Alex.under</h3>
+                    <p class="project-status" data-status="published" data-i18n="projects.status.published">
+                        Опубликован
+                    </p>
+                    <p data-i18n="projects.portfolio.description">
+                        Учебное портфолио. Мой первый проект в рамках AI Web Academy.
+                    </p>
+                    <a href="https://alexunderworking.github.io/personal-portfolio/"
+                       data-i18n="projects.portfolio.link">Открыть опубликованное портфолио</a>
+                </article>
+
+                <article class="project-card" aria-labelledby="project-landscaping-title">
+                    <h3 id="project-landscaping-title" data-i18n="projects.landscaping.title">
+                        Сайт услуг по благоустройству территорий
+                    </h3>
+                    <p class="project-status" data-status="planned" data-i18n="projects.status.planned">
+                        Запланирован
+                    </p>
+                    <p data-i18n="projects.landscaping.description">
+                        Сайт для специалиста, который занимается благоустройством территорий.
+                        Основные услуги — создание посевных и укладка рулонных газонов, механизированная
+                        обработка земли, обустройство парковок и дорожек, копка траншей, устройство
+                        дренажных систем и уборка снега трактором.
+                    </p>
+                </article>
+
+                <article class="project-card" aria-labelledby="project-dental-title">
+                    <h3 id="project-dental-title" data-i18n="projects.dental.title">
+                        Сайт стоматологической клиники
+                    </h3>
+                    <p class="project-status" data-status="planned" data-i18n="projects.status.planned">
+                        Запланирован
+                    </p>
+                    <p data-i18n="projects.dental.description">
+                        Проект для стоматологической клиники, который планируется разработать с использованием ИИ.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacts" aria-labelledby="contacts-title" tabindex="-1">
+            <h2 id="contacts-title" data-i18n="contacts.title">Контакты</h2>
+            <p data-i18n="contacts.description">Контактная информация появится позже.</p>
         </section>
     </main>
 
-    <footer>
-        <p>2026. Alex.under — личное портфолио.</p>
+    <footer class="site-footer">
+        <p data-i18n="footer.signature">2026. Alex.under — личное портфолио.</p>
+        <a href="#top" data-i18n="footer.backToTop">Наверх</a>
     </footer>
     <script src="script.js"></script>
 </body>

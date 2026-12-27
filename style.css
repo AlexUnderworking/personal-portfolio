@@ -1,0 +1,153 @@
+/* Общие настройки */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #041647;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+
+header {
+    background: #1e293b;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #38bdf8;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+    color: #94a3b8;
+}
+
+/* Навигация */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #87d5f7d3;
+}
+
+/* Основное содержимое */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: #1e293b;
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+h3 {
+    color: #f8fafc;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Подвал сайта */
+
+footer {
+    background: #1e293b;
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+/* Адаптация для смартфонов */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    header {
+        padding: 40px 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+button {
+    background-color: #01944a;
+    color: #0f172a;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #7dd3fc;
+}
+/* Светлая тема */
+
+body.light-theme {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+body.light-theme header,
+body.light-theme section,
+body.light-theme footer {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+}
+
+body.light-theme h1,
+body.light-theme h2 {
+    color: #0369a1;
+}
+
+body.light-theme h3,
+body.light-theme nav a {
+    color: #1e293b;
+}
+
+body.light-theme header p,
+body.light-theme footer {
+    color: #475569;
+}

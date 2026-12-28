@@ -2,6 +2,7 @@
     const translations = {
         ru: {
             "page.title": "Alex.under — портфолио AI-веб-разработчика",
+            "page.description": "Alex.under — портфолио AI-веб-разработчика. Создание современных сайтов для малого бизнеса, веб-технологии, искусственный интеллект и учебные проекты.",
             "nav.skip": "Перейти к основному содержимому",
             "nav.label": "Основная навигация",
             "nav.menu": "Меню",
@@ -56,6 +57,7 @@
         },
         en: {
             "page.title": "Alex.under — AI Web Developer Portfolio",
+            "page.description": "Alex.under — AI web developer portfolio. Modern websites for small businesses, web technologies, artificial intelligence, and learning projects.",
             "nav.skip": "Skip to main content",
             "nav.label": "Main navigation",
             "nav.menu": "Menu",
@@ -152,6 +154,11 @@
         const messages = translations[currentLanguage];
 
         document.documentElement.lang = currentLanguage;
+
+        const metaDescription = document.querySelector('meta[name="description"]');
+        if (metaDescription) {
+            metaDescription.content = messages["page.description"];
+        }
 
         // The title element uses the same translation attributes as the page text.
         for (const element of document.querySelectorAll("[data-i18n]")) {

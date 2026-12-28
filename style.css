@@ -307,12 +307,22 @@ button {
     text-underline-offset: .2em;
 }
 
-body[data-mobile-menu] {
+/* Two control rows, header padding, row gap and bottom border. */
+:root:has(body[data-mobile-menu]) {
+    --mobile-header-height: calc(2 * 2.75rem + 1.3rem + .55rem + 1px);
     --header-offset: 1rem;
+    scroll-padding-block-start: var(--mobile-header-height);
+}
+
+@media (width < 22.5rem) {
+    :root:has(body[data-mobile-menu]) {
+        --mobile-header-height: calc(3 * 2.75rem + 1.3rem + .55rem + .5rem + 1px);
+    }
 }
 
 [data-mobile-menu] .site-header {
-    position: relative;
+    position: sticky;
+    inset-block-start: 0;
     grid-template-columns: minmax(0, 1fr) auto;
     row-gap: .55rem;
     padding-block: .65rem;
@@ -330,6 +340,9 @@ body[data-mobile-menu] {
 }
 
 [data-mobile-menu] .site-nav {
+    max-block-size: max(3.5rem, calc(100dvh - var(--mobile-header-height) - 1.55rem));
+    overflow-y: auto;
+    scroll-padding-block: .35rem;
     grid-area: auto / 1 / auto / -1;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
